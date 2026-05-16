@@ -5,9 +5,9 @@ import Row from './components/Row';
 function App() {
     const[friends,setfriends]=useState([
         { id:1, name: "balayya", age: 16, email: "balayya@gmail.com" },
-        { id:2, name: "chiru", age: 26, email: "chiru@gmail.com" },
-        { id:3, name: "abcd", age:36, email: "abcd@gmail.com" },
-        { id:4, name: "xyz", age: 46, email: "xyz@gmail.com" },
+        { id:2, name: "nithish", age: 20, email: "nithish@gmail.com" },
+        { id:3, name: "Chowdary", age:22, email: "Chowdary@gmail.com" },
+        { id:4, name: "Duddukuri", age: 23, email: "Duddukuri@gmail.com" },
     ])
 
 
